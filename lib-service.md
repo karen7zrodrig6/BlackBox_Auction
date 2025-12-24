@@ -1,0 +1,3 @@
+# inventory
+
+Auto generated file.
